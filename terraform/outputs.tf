@@ -1,0 +1,5 @@
+output "cluster_name" { value = module.eks.cluster_name }
+output "cluster_arn" { value = module.eks.cluster_arn }
+output "cluster_endpoint" { value = module.eks.cluster_endpoint }
+output "oidc_provider" { value = module.eks.oidc_provider }
+output "private_subnets" { value = module.vpc.private_subnets }
